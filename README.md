@@ -2,7 +2,7 @@
 
 Excel dashboard on 31,047 order lines of Full Cart Store sales in 2022, built to show which customers, states, channels and months drive sales.
 
-**View the project:** [Excel workbook]([excel/Full_Cart_Store_Dashboard.xlsx](https://github.com/pratikpk7685-sys/full-cart-store-sales-analysis-excel/blob/main/Full%20Cat%20Store%20Data%20And%20Dashboard.xlsx)) · [Slides (PDF)]([presentation/Full_Cart_Store_Sales_Analysis.pdf](https://github.com/pratikpk7685-sys/full-cart-store-sales-analysis-excel/blob/main/Full%20Cart%20Store%202022%20Sales%20Analysis.pdf))
+**View the project:** [Excel workbook](https://github.com/pratikpk7685-sys/full-cart-store-sales-analysis-excel/blob/main/Full%20Cat%20Store%20Data%20And%20Dashboard.xlsx) · [Slides (PDF)](https://github.com/pratikpk7685-sys/full-cart-store-sales-analysis-excel/blob/main/Full%20Cart%20Store%202022%20Sales%20Analysis.pdf)
 
 ## 30-second summary
 
