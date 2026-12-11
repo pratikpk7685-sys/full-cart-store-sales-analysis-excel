@@ -2,13 +2,13 @@
 
 Excel dashboard on 31,047 order lines of Full Cart Store sales in 2022, built to show which customers, states, channels and months drive sales.
 
-**View the project:** [Excel workbook]([excel/Full_Cart_Store_Dashboard.xlsx](https://github.com/pratikpk7685-sys/full-cart-store-sales-analysis-excel/blob/main/Full%20Cat%20Store%20Data%20And%20Dashboard.xlsx)) · [Slides (PDF)]([presentation/Full_Cart_Store_Sales_Analysis.pdf](https://github.com/pratikpk7685-sys/full-cart-store-sales-analysis-excel/blob/main/Full%20Cart%20Store%202022%20Sales%20Analysis.pdf)) 
+**View the project:** [Excel workbook]([excel/Full_Cart_Store_Dashboard.xlsx](https://github.com/pratikpk7685-sys/full-cart-store-sales-analysis-excel/blob/main/Full%20Cat%20Store%20Data%20And%20Dashboard.xlsx)) · [Slides (PDF)]([presentation/Full_Cart_Store_Sales_Analysis.pdf](https://github.com/pratikpk7685-sys/full-cart-store-sales-analysis-excel/blob/main/Full%20Cart%20Store%202022%20Sales%20Analysis.pdf))
 
 ## 30-second summary
 
 Sales are driven by women, adults aged 30 to 50, three states (Maharashtra, Karnataka and Uttar Pradesh) and three channels (Amazon, Myntra and Flipkart). Sales peak in March and fade toward year end, and 6.9% of sales value is lost to cancellations, returns and refunds.
 
-![Full Cart Store Annual Report 2022 dashboard]([images/full-cart-store-sales-dashboard-2022.png](https://github.com/pratikpk7685-sys/full-cart-store-sales-analysis-excel/blob/main/Full%20Cart%20Store%20Anuual%20Report%202022%20Dashboard.png))
+![Full Cart Store Annual Report 2022 dashboard](https://github.com/pratikpk7685-sys/full-cart-store-sales-analysis-excel/blob/main/Full%20Cart%20Store%20Anuual%20Report%202022%20Dashboard.png)
 
 ## Business problem
 
