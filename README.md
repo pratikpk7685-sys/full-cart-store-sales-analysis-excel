@@ -2,7 +2,6 @@
 
 Excel dashboard analyzing 31,047 order lines of Full Cart Store sales in 2022, built to show which customers, states, channels and months drive sales.
 
-![Image alt](https://github.com/pratikpk7685-sys/Road-accident-dashboard-excel/blob/cafb78cfce53da51f184ca360bc9728171fe989b/Accident%20Dashboard.png)
 ![Full Cart Store Annual Report 2022 dashboard](https://github.com/pratikpk7685-sys/full-cart-store-sales-analysis-excel/blob/320c7de36b43bf8a97e2773f807f6abf0d368ba2/Full%20Cart%20Store%20Anuual%20Report%202022%20Dashboard.png)
 
 ## Key findings
