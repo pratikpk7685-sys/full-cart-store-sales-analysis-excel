@@ -98,11 +98,6 @@ Full Cart Store wants an annual sales report for 2022 to understand its customer
 
 </details>
 
-<details>
-<summary><b>Repository structure</b></summary>
-
-</details>
-
 ## How to open
 
 Download `Full_Cart_Store_Dashboard.xlsx` and open the `REPORTFULL` sheet. Use the Month and Category slicers to filter the dashboard.
@@ -113,8 +108,7 @@ Thank you to Grow Data Skills for the Data Analytics Bootcamp and the guided pro
 
 ## Contact
 
-Pratik Karande, aspiring Data Analyst
+Pratik Karande,
 
 - LinkedIn: [linkedin.com/in/pratikkarande7685](https://linkedin.com/in/pratikkarande7685))
 
-Slides designed by Pratik Karande with the help of Claude AI.
