@@ -26,11 +26,17 @@ Full Cart Store wants an annual sales report for 2022 to understand its customer
 
 
 **Women buy the most.** Women bring in 64% of the sales, and about 7 out of every 10 items ordered are bought by women. People aged 30 to 50 place about half of all orders, and women order more than men in every age group. The store should aim its offers at women aged 30 to 50.
+
 **Men spend more each time.** Men order less often, but they spend more on each item: ₹802 compared with ₹629 for women, which is about 27% more. The store could try special premium offers for men.
+
 **Three states bring in the most money.** Maharashtra, Karnataka and Uttar Pradesh together bring in 37% of all sales, more than a third. The store should run local campaigns in these states.
+
 **Three shopping sites do most of the work.** Amazon, Myntra and Flipkart handle 80% of the items ordered, which is 4 out of every 5. The store should spend its advertising money, offers and coupons on these three sites.
+
 **Sales are best early in the year.** March was the best month, with ₹1.93M in sales. Sales then slowly drop, and October to December together make up only 23% of the year's sales. The store should plan its big offers for January to April and find ways to bring in more shoppers at the end of the year.
+
 **One kind of product leads.** The "Set" category sells the most, with ₹10.51M, which is about half of all sales. The store should keep promoting this category.
+
 **Some sales are lost after the order.** Out of every 100 items ordered, 92 were delivered. About 7 out of every ₹100 of sales (6.9%, or ₹1.47M in total) was cancelled, returned or refunded. The store should look for ways to reduce cancellations and returns.
 
 ## Dashboard walkthrough: why each chart
