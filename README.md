@@ -24,15 +24,14 @@ Full Cart Store wants an annual sales report for 2022 to understand its customer
 
 ## Key findings and recommended actions
 
-| Finding | Evidence | Recommended action |
-|---|---|---|
-| Women drive sales | 64% of sales and 69% of order lines. Ages 30 to 50 place 51% of order lines, and women lead every age group | Target women aged 30 to 50 |
-| Men spend more per line | ₹802 vs ₹629 per order line (about 27% more) | Test premium offers for men |
-| Three states lead | Maharashtra, Karnataka and Uttar Pradesh bring in 37% of sales | Run regional campaigns there |
-| Three channels dominate | Amazon, Myntra and Flipkart account for 80% of order lines | Focus ads, offers and coupons on them |
-| Sales peak, then fade | March peaked at ₹1.93M; October to December make up only 23% of sales | Time big offers for January to April and work on lifting October to December |
-| One category leads | Set brings in ₹10.51M, about 50% of sales | Promote the Set category |
-| Sales are lost after ordering | 92% of order lines were delivered; 6.9% of sales value (₹1.47M) was cancelled, returned or refunded | Reduce cancellations and returns |
+
+**Women buy the most.** Women bring in 64% of the sales, and about 7 out of every 10 items ordered are bought by women. People aged 30 to 50 place about half of all orders, and women order more than men in every age group. The store should aim its offers at women aged 30 to 50.
+**Men spend more each time.** Men order less often, but they spend more on each item: ₹802 compared with ₹629 for women, which is about 27% more. The store could try special premium offers for men.
+**Three states bring in the most money.** Maharashtra, Karnataka and Uttar Pradesh together bring in 37% of all sales, more than a third. The store should run local campaigns in these states.
+**Three shopping sites do most of the work.** Amazon, Myntra and Flipkart handle 80% of the items ordered, which is 4 out of every 5. The store should spend its advertising money, offers and coupons on these three sites.
+**Sales are best early in the year.** March was the best month, with ₹1.93M in sales. Sales then slowly drop, and October to December together make up only 23% of the year's sales. The store should plan its big offers for January to April and find ways to bring in more shoppers at the end of the year.
+**One kind of product leads.** The "Set" category sells the most, with ₹10.51M, which is about half of all sales. The store should keep promoting this category.
+**Some sales are lost after the order.** Out of every 100 items ordered, 92 were delivered. About 7 out of every ₹100 of sales (6.9%, or ₹1.47M in total) was cancelled, returned or refunded. The store should look for ways to reduce cancellations and returns.
 
 ## Dashboard walkthrough: why each chart
 
@@ -96,22 +95,11 @@ Full Cart Store wants an annual sales report for 2022 to understand its customer
 <details>
 <summary><b>Repository structure</b></summary>
 
-```
-full-cart-store-sales-analysis-excel/
-├── README.md
-├── excel/
-│   └── Full_Cart_Store_Dashboard.xlsx
-├── images/
-│   └── full-cart-store-sales-dashboard-2022.png
-└── presentation/
-    └── Full_Cart_Store_Sales_Analysis.pdf
-```
-
 </details>
 
 ## How to open
 
-Download `excel/Full_Cart_Store_Dashboard.xlsx` and open the `REPORTFULL` sheet. Use the Month and Category slicers to filter the dashboard.
+Download `Full_Cart_Store_Dashboard.xlsx` and open the `REPORTFULL` sheet. Use the Month and Category slicers to filter the dashboard.
 
 ## Credits
 
@@ -121,7 +109,6 @@ Thank you to Grow Data Skills for the Data Analytics Bootcamp and the guided pro
 
 Pratik Karande, aspiring Data Analyst
 
-- LinkedIn: [linkedin.com/in/pratikkarande7685](https://linkedin.com/in/pratikkarande7685)
-- GitHub: [github.com/pratikpk7685-sys](https://github.com/pratikpk7685-sys)
+- LinkedIn: [linkedin.com/in/pratikkarande7685](https://linkedin.com/in/pratikkarande7685))
 
 Slides designed by Pratik Karande with the help of Claude AI.
